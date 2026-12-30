@@ -65,6 +65,12 @@ The outputs `dead` and `unsure` hold addresses separated by commas, and `checked
 
 The addresses found are sent to the ValidEmail API, and they appear in the run's log. In a public repository, anyone can read that log.
 
+ValidEmail's [privacy policy](https://validemail.net/Docs/privacy-policy) says how it handles them.
+
+## Help
+
+Open an issue here, or [contact ValidEmail](https://validemail.net/Home/Contact).
+
 ## License
 
 MIT
