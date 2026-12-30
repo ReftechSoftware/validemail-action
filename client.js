@@ -2,7 +2,7 @@
 
 // The client from https://github.com/ReftechSoftware/validemail-node, copied so that the action needs no install.
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 const DEFAULT_BASE_URL = 'https://api.validemail.net';
 

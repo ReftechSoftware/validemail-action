@@ -1,5 +1,5 @@
 name: Dead email address check
-description: Find the email addresses in your files, such as SECURITY.md, and report the ones that can no longer receive mail
+description: 'Email verification for the addresses in your files: finds the ones that can no longer receive mail, using ValidEmail'
 author: ValidEmail
 branding:
   icon: mail
