@@ -1,0 +1,40 @@
+name: Dead email address check
+description: Find the email addresses in your files, such as SECURITY.md, and report the ones that can no longer receive mail
+author: ValidEmail
+branding:
+  icon: mail
+  color: blue
+inputs:
+  api-key:
+    description: Your ValidEmail API key, from a repository secret
+    required: true
+  files:
+    description: Files to read, one per line. Patterns such as docs/**/*.md work
+    required: false
+    default: ''
+  emails:
+    description: More addresses to check, separated by spaces, commas or new lines
+    required: false
+    default: ''
+  ignore:
+    description: Addresses or domains to leave out, separated by spaces, commas or new lines
+    required: false
+    default: ''
+  max-checks:
+    description: Stop before checking anything if more addresses than this are found. Each check costs 1 credit
+    required: false
+    default: '20'
+  fail-on-dead:
+    description: Set to false to only warn about dead addresses
+    required: false
+    default: 'true'
+outputs:
+  dead:
+    description: The addresses that cannot receive mail, separated by commas
+  unsure:
+    description: The addresses without a clear answer, separated by commas. Do not treat them as dead
+  checked:
+    description: How many addresses were checked
+runs:
+  using: node24
+  main: index.js
